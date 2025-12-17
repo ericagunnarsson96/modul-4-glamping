@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glamping skogsgläntan</title>
+    <meta name="description" content="upplev glamping vid den underbara sjon Fjal. bo i mysiga glaming talt och njut av en rofylld miljo hos skogsglantan camping.">
+    <link rel="stylesheet" href="style.css">
+    <script>
+        function myFunction() {
+        var x = document.getElementById("mytopnav");
+        if (x.className === "topnav") {
+        x.className += " responsive";
+        } else {
+        x.className = "topnav";
+        }
+        }
+    </script>
+</head>
+
+<body>
+    <header>
+     <img class="logga" src="bilder/logga.webp" alt="Skogsgläntans-logga">
+        <nav class="topnav" id="mytopnav">
+            <a href="index.html" class="active">Hem</a>
+            <a href="boka.html">Boka</a> 
+            <a href="kontakt.html">Kontakt</a>
+            <a href="aktiviteter.html">Aktiviteter</a>
+            <a href="javascript:void(0);" class="icon" onclick="myFunction()">☰</a>
+        </nav>
+    
+     
+    </header>
+    
+  
+    <main>
+        <section class="headline">
+            <h1>Välkommen till Skogsgläntan glamping!</h1>
+        </section>
+
+        <!-- Text -->
+        <div class="hem">
+            <div class="text">
+                <br> <p>Hos oss på skogsgläntan väntar en unik glampingupplevelse med naturen precis utanför dörren.</p>
+                <p> <br>Vår plats ligger precis vid sjön Fjäl och vi är omgiven av en vacker natur. 
+                    Här vaknar du upp till en magisk utsikt över vattnet och avslutar dagen framför en sprakande brasa. 
+                    Vi vill skapa en plats där du kan koppla av, andas och känna närheten till naturen. 
+                    Oavsett om du söker en lugn paus i vardagen eller ett romantiskt äventyr, vill vi ge dig en minnesvärd upplevelse! 
+                    </p>
+            </div>
+
+        <!-- Bildspel -->
+            <div class="slideshow-container">
+                <div class="mySlides fade">
+                    <img src="bilder/glamping-taltplats.webp" alt="glampingens talt vid sjon">
+                    <div class="text-slideshow">Glampingens tält vid sjön</div>
+                </div>
+
+                <div class="mySlides fade">
+                    <img src="bilder/glamping-miljo-sallskap.webp" alt="glampingens uteplats">
+                    <div class="text-slideshow">Uteplats</div>
+                </div>
+
+                 <div class="mySlides fade">
+                    <img src="bilder/utsikt-sjo.webp" alt="sjon fjal">
+                    <div class="text-slideshow">Fjäl sjön </div>
+                </div>
+            
+          <!-- Pilar -->
+                <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+                <a class="next" onclick="plusSlides(1)">&#10095;</a>
+             </div> 
+
+            <br>
+            <div class="dots">
+                <span class="dot" onclick="currentSlide(1)"></span>
+                 <span class="dot" onclick="currentSlide(2)"></span>
+                 <span class="dot" onclick="currentSlide(3)"></span>
+            </div>
+        </div>
+
+   
+  </main>
+
+    <footer>
+        <p> <strong>Skogsgläntan glamping</strong> | Telefon: 070-000 000 | Fjäl, 843 96 Gällö </p>
+    </footer>
+
+   <script>
+       let slideIndex = 1;
+        showSlides(slideIndex);
+
+        // Next/previous controls
+        function plusSlides(n) {
+        showSlides(slideIndex += n);
+        }
+
+        // Thumbnail image controls
+        function currentSlide(n) {
+        showSlides(slideIndex = n);
+        }
+
+        function showSlides(n) {
+        let i;
+        let slides = document.getElementsByClassName("mySlides");
+        let dots = document.getElementsByClassName("dot");
+        if (n > slides.length) {slideIndex = 1}
+        if (n < 1) {slideIndex = slides.length}
+        for (i = 0; i < slides.length; i++) {
+       slides[i].style.display = "none";
+       }
+        for (i = 0; i < dots.length; i++) {
+        dots[i].className = dots[i].className.replace(" active", "");
+        }
+        slides[slideIndex-1].style.display = "block";
+       dots[slideIndex-1].className += " active";
+      }
+    </script>
+
+</body>
+
+</html>

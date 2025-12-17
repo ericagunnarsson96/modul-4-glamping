@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glamping skogsgläntan-Boka</title>
+    <meta name="description" content="Boka glamping hos skogsgläntan. Välj datum, antal personer och skicka din bokningsförfrågan.">
+    <link rel="stylesheet" href="style.css"> 
+    <script>
+        function myFunction() {
+        var x = document.getElementById("mytopnav");
+        if (x.className === "topnav") {
+        x.className += " responsive";
+        } else {
+        x.className = "topnav";
+        }
+        }
+      </script>
+</head>
+
+<body>
+    <header>
+     <img class="logga" src="bilder/logga.webp" alt="Skogsgläntans-logga">
+        <nav class="topnav" id="mytopnav">
+            <a href="index.html" class="active">Hem</a>
+            <a href="boka.html">Boka</a> 
+            <a href="kontakt.html">Kontakt</a>
+            <a href="aktiviteter.html">Aktiviteter</a>
+            <a href="javascript:void(0);" class="icon" onclick="myFunction()">☰</a>
+        </nav>
+    </header>
+  
+    <main class="columns">
+        <section class="boka">
+             <h2>Boka ditt tält här:</h2> 
+             
+             <form>
+                <fieldset> 
+                    <legend> <strong>Fyll i dina uppgifter här:</strong>  </legend>
+                    
+                    <div class="formgrupp"> 
+                        <label for="firstname">*Förnamn:</label>
+                        <input type="text" id="firstname" name="firstname" required>
+                    </div>
+
+                    <div class="formgrupp"> 
+                        <label for="lastname">*Efternamn:</label>
+                        <input type="text" id="lastname" name="lastname" required>
+                    </div>
+
+                    <div class="formgrupp">
+                        <label for="email">*Epost:</label>
+                        <input type="email" id="email" name="email" required placeholder="namn@exempel.se">
+                    </div>
+
+                    <div class="formgrupp">
+                        <label for="mobile">*Mobilnummer:</label>
+                        <input type="tel" id="mobile" name="mobile" required>
+                    </div>
+
+                    <div class="formgrupp">
+                        <label for="arrive-date">*Ankomst:</label>
+                        <input type="date" id="arrive-date" name="arrive-date" required>
+                    </div>
+
+                    <div class="formgrupp">
+                        <label for="departure-date">*Avresa:</label>
+                        <input type="date" id="departure-date" name="departure-date" required>
+                    </div>
+
+                    <div class="formgrupp">
+                        <label for="antal"> Antal personer:</label>
+                        <select id="antal" name="antal"> 
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                        </select> 
+                    </div>
+
+                    <div class="formgrupp">
+                        <label for="onskemal">Har ni några önskemål?</label>
+                        <textarea id="onskemal" name="onskemal" rows="5" cols="40" placeholder="Önskar..."></textarea>
+                    </div>    
+
+                    <button type="submit">Skicka</button>
+                </fieldset>
+            </form>
+        </section>
+
+        <section class="ingar">
+            <h2>Våra glamping tält:</h2>
+            <p> Våra glamping tält är rymliga och fullt utrustade för en bekväm vistelse i naturen. I varje tält hittar du:</p>
+                <ul>
+                    <li>En bekväm dubbelsäng med mjuka sängkläder</li>
+                    <li>Mysiga sittplatser</li>
+                    <li>Förvaringslåda för kläder och tillhörigheter</li>
+                    <li>Värmelampa för kalla kvällar</li>
+                    <li>Eluttag för laddning av telefon och små apparater.</li>
+                    <li>Bord och stolar utanför för frukost och middag</li>
+                </ul> 
+            <img class="vart-talt" src="bilder/glamping-talt.webp" alt="Vårt tält">
+        </section> 
+    </main>
+
+    <footer>
+            <p> <strong>Skogsgläntan glamping</strong> | Telefon: 070-000 000 | Fjäl, 843 96 Gällö</p>
+    </footer>
+
+</body>
+
+
+</html>

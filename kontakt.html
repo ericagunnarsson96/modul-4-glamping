@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glamping skogsgläntan</title>
+    <meta name="description" content="kontakt skogsglantan, adress, telefonnummer och karta till glampingen.">
+    <link rel="stylesheet" href="style.css">
+    <script>
+        function myFunction() {
+        var x = document.getElementById("mytopnav");
+        if (x.className === "topnav") {
+        x.className += " responsive";
+        } else {
+        x.className = "topnav";
+        }
+        }
+      </script>
+</head>
+
+<body>
+    <header>
+     <img class="logga" src="bilder/logga.webp" alt="Skogsgläntans-logga">
+        <nav class="topnav" id="mytopnav">
+            <a href="index.html" class="active">Hem</a>
+            <a href="boka.html">Boka</a> 
+            <a href="kontakt.html">Kontakt</a>
+            <a href="aktiviteter.html">Aktiviteter</a>
+            <a href="javascript:void(0);" class="icon" onclick="myFunction()">☰</a>
+        </nav>
+    
+     
+    </header>
+
+    <main class="hitta-kontakt">
+            <section class="kontakt">
+                <h2>Kontakta oss </h2>
+                <p> Om du har några frågor eller önskemål så ta gärna kontakt med oss på telefon
+                    eller mail:</p>
+                <p>E-mail: info@skogsglantan.se</p>
+                <p>Telefonnummer: 070 000 0000</p>
+            </section> 
+
+             <section class= "hitta">
+                <h2> Hitta till oss: </h2>
+                <p> <strong>Vår adress är:</strong> Fjäl 843 96 Gällö </p>
+                <p> Vi ligger cirka 30 minuter ifrån Östersund. Precis vid oss ligger sjön Fjälsö som man kan fiska i och många fina vandringsleder runtom.</p>
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7294.538683156738!2d15.114891821788465!3d62.80166322981749!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x466f82e9dc594dbf%3A0x287098951f464e8c!2s843%2096%20Fj%C3%A4l!5e0!3m2!1ssv!2sse!4v1762713438063!5m2!1ssv!2sse" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade" title="Karta över glampingen Skogsgläntan"></iframe>
+             </section>
+    </main>
+
+    <footer>
+         <p> <strong>Skogsgläntan glamping</strong> | Telefon: 070-000 000 | Fjäl, 843 96 Gällö</p>
+    </footer>
+</body>
+
+
+</html>

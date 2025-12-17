@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glamping skogsgläntan</title>
+    <meta name="description" content="Upptäck våra aktiviteter på skogsgläntan glamping, vandring, bastu, kanot och brasa. ">
+    <link rel="stylesheet" href="style.css">
+    <script>
+        function myFunction() {
+        var x = document.getElementById("mytopnav");
+        if (x.className === "topnav") {
+        x.className += " responsive";
+        } else {
+        x.className = "topnav";
+        }
+        }
+      </script>
+</head>
+
+<body>
+    <header>
+     <img class="logga" src="bilder/logga.webp" alt="Skogsgläntans-logga">
+        <nav class="topnav" id="mytopnav">
+            <a href="index.html" class="active">Hem</a>
+            <a href="boka.html">Boka</a> 
+            <a href="kontakt.html">Kontakt</a>
+            <a href="aktiviteter.html">Aktiviteter</a>
+            <a href="javascript:void(0);" class="icon" onclick="myFunction()">☰</a>
+        </nav>
+    
+     
+    </header>
+
+    <main>
+        
+        <section class="headline">
+            <h1>Aktiviteter</h1>
+        </section>
+       
+            
+        <div class="aktiviteter">
+            <article class="vandring">
+                <h2>Vandringsleder</h2>
+                <p>Runtom finns det flera olika fina vandringsleder på 2km, 4km och 6km. Passa på att njuta av den vackra gröna naturen, plocka blåbär eller svamp om du hittar det </p>
+                <img src="bilder/vandring.webp" alt="Vandringsleder">
+            </article>
+
+            <article class="kanot">
+                <h2>Kanot</h2>
+                <p>Låna våra kanoter och paddla ut på sjön. Passa på att ta med ett fiskespö och hoppas på att få napp. </p>
+                <img src="bilder/kanot.webp" alt="Kanot ute på sjön">
+            </article>
+
+            <article class="brasa">
+                <h2>Laga mat över öppen eld</h2>
+                <p>Laga en god middag över öppen eld och sitt och njut av den spraklande värmen resten av kvällen under stjärnorna.</p>
+                <img src="bilder/brasa.webp" alt="Öppen eld">
+            </article>
+
+            <article class="basta">
+                <h2>Basta</h2>
+                <p>Ta ett dopp i sjön och sen hoppa in i den värmande bastun. 
+                    Om ni önskar så finns det eteriska oljor som ni kan tillsätta i bastun och andas in ljuvlig doft av eukalyptus eller lavendel. </p>
+                <img src="bilder/bastu.webp" alt="Bastu">
+            </article>
+        </div>
+    </main>
+
+  <footer>
+        <p> <strong>Skogsgläntan glamping</strong> | Telefon: 070-000 000 | Fjäl, 843 96 Gällö</p>
+    </footer>
+
+</body>
+
+
+</html>
